@@ -7,7 +7,7 @@ def compose_list(d, fmtvar, *listvars, **kw):
     lst = [fmt.format(*x) for x in itertools.product(*lists)]
     return (kw.get('sep') or ' ').join(lst)
 ```
-SYSTEMD_SERVICE_${PN} += "${@compose_list(d, "obmc-power-{0}@.target", "start-pre start on stop-pre stop off reset-on")}"
+`SYSTEMD_SERVICE_${PN} += "${@compose_list(d, "obmc-power-{0}@.target", "start-pre start on stop-pre stop off reset-on")}"`
 SYSTEMD_SERVICE_${PN}  will include   
 `obmc-power-start-pre@.target`  
 `obmc-power-start@.target`  
