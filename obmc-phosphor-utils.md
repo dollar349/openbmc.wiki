@@ -9,10 +9,10 @@ def compose_list(d, fmtvar, *listvars, **kw):
 ```
 SYSTEMD_SERVICE_${PN} += "${@compose_list(d, "obmc-power-{0}@.target", "start-pre start on stop-pre stop off reset-on")}"
 SYSTEMD_SERVICE_${PN}  will include   
-`obmc-power-start-pre@.target`
-`obmc-power-start@.target`
-`obmc-power-on@.target`
-`obmc-power-stop-pre@.target`
-`obmc-power-stop@.target`
-`obmc-power-off@.target`
-`obmc-power-reset-on@.target`
+`obmc-power-start-pre@.target`  
+`obmc-power-start@.target`  
+`obmc-power-on@.target`  
+`obmc-power-stop-pre@.target`  
+`obmc-power-stop@.target`  
+`obmc-power-off@.target`  
+`obmc-power-reset-on@.target`  
